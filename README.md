@@ -1,4 +1,3 @@
-Week-2-module
 About Me
 Hi! I'm Aviral Kumar Verma, a passionate developer and learner. I'm currently working through Week 2 module content, focusing on building my skills and expanding my knowledge in software development.
 
